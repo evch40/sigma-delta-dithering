@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the commit used."
+title: "Fundamental Limits of Input Dithering in First-Order Sigma–Delta Modulation — Reproduction Code"
+type: software
+authors:
+  - family-names: Choudhary
+    given-names: Evyavan
+    affiliation: Georgia Institute of Technology
+repository-code: "https://github.com/evch40/sigma-delta-dithering"

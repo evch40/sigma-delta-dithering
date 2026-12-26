@@ -1,0 +1,6 @@
+reset DFT, continued fraction separation and small divisors: pass
+random-alignment covariances by segment enumeration: pass
+nominal subtraction identity by integrating over all reset intervals: pass
+quadrature refinement, record mass and energy: pass
+grid minimizers including harmonic residual bounds: pass
+gain sweep using explicit block weights: pass

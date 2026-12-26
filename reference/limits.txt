@@ -1,0 +1,3 @@
+1792 parameter combinations passed
+36 gain decompositions passed
+12 finite Fourier shift identities passed
