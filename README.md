@@ -30,13 +30,6 @@ The script builds in a new [local working directory](#outputs) named `run`. For 
 
 Table I states analytic rates. The [numerical checks](src/audit.py) and [short-lag and gain checks](src/limits.py) test finite identities. They do not establish the asymptotic bounds. See the [reproduction notes](REPRODUCTION.md) for seeds, assumptions and column definitions.
 
-## Earlier research
+## Related work
 
-The links below identify earlier versions of the analysis, in the order cited in the manuscript.
-
-1. [Original periodic-input analysis](https://github.com/evch40/Math-Research/blob/581e908c8929ea8a1f3b9b88714b3fded5a7c207/periodic-sigma-delta/PeriodicSigmaDelta.pdf) · [Cited version](https://github.com/evch40/Math-Research/blob/032eca7caad59467660a7a4d3441eebd9f495c14/periodic-sigma-delta/PeriodicSigmaDelta.pdf)
-2. [First offset note](https://github.com/evch40/Math-Research/blob/c40c5017069b629a02184f0c3a4e0d98ba9ff8a9/sigma-delta-frontier/supplement/offsets/engineering-note.pdf) · [Open-loop offset converse and held-code acquisition](https://github.com/evch40/Math-Research/blob/f98c1a1a2677b4823fc5f3658198eb458de66849/sigma-delta-frontier/supplement/offsets/engineering-note.pdf)
-3. [Input swing, comparator headroom and finite records](https://github.com/evch40/Math-Research/blob/f98c1a1a2677b4823fc5f3658198eb458de66849/sigma-delta-frontier/insertion-paper/manuscript.pdf)
-4. [Two-level switching and expanded converter analysis](https://github.com/evch40/Math-Research/blob/f98c1a1a2677b4823fc5f3658198eb458de66849/sigma-delta-frontier/engineering-integrated/manuscript.pdf)
-
-The present study examines independent blocks of arbitrary length and the joint choice of draw variance and refresh interval under uncertain gain and additive input noise.
+The earlier research draft [Where Dither Enters a One-Bit Converter: Input Rails, Threshold Headroom, and Finite-Record Error](https://github.com/evch40/Math-Research/blob/f98c1a1a2677b4823fc5f3658198eb458de66849/sigma-delta-frontier/engineering-integrated/manuscript.pdf) is cited as reference [15] in the manuscript. It compares a single offset held throughout a recording with an offset refreshed at every sample. The present study treats all intermediate refresh intervals and optimizes both the interval and the draw variance under gain uncertainty and additive input noise.
